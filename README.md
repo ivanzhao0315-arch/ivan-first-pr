@@ -4,7 +4,7 @@ A demo project for my first pull request with Claude.
 
 ## About
 
-This repository demostrates how to open a pull request using the GitHub CLI.
+This repository demonstrates how to open a pull request using the GitHub CLI.
 
 ## Getting Started
 
